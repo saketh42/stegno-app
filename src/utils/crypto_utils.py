@@ -71,7 +71,10 @@ def gcd(a: int, b: int) -> int:
     return abs(a)
 
 
-def extended_gcd(a: int, b: int) -> tuple[int, int, int]:
+def extended_gcd(
+    a: int, 
+    b: int
+) -> tuple[int, int, int]:
     """
     Calculate the extended GCD for 2 numbers
 
@@ -119,9 +122,9 @@ def mod_inverse(e: int, phi: int) -> int:
 
 
 def generate_keypair(
-        p: int | None = None, 
-        q: int | None = None
-        ) -> tuple[tuple[int, int], tuple[int, int]]:
+    p: int | None = None, 
+    q: int | None = None
+) -> tuple[tuple[int, int], tuple[int, int]]:
     """
     Generate an RSA public and private key pair.
 

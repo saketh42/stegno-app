@@ -1,8 +1,9 @@
 from src.utils.crypto_utils import PublicKey
 
 
-def encrypt(message: str, 
-            public_key: PublicKey
+def encrypt(
+    message: str, 
+    public_key: PublicKey
 ) -> list[int]:
     """
     Encrypt a plaintext message using an RSA public key.
