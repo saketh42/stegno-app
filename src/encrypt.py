@@ -24,7 +24,7 @@ def encrypt(message: str,
     e, n = public_key
 
     if not isinstance(e, int) or not isinstance(n, int):
-        raise TypeError("Public key componenets must be integers.")
+        raise TypeError("Public key components must be integers.")
 
     if e <= 0 or n <= 0:
         raise ValueError("Public key components must be positive.")

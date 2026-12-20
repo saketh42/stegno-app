@@ -80,7 +80,10 @@ def extended_gcd(a: int, b: int) -> tuple[int, int, int]:
         b: Second number
 
     Returns:
-        Extended GCD triplets when GCD is 1
+    Tuple containing:
+        - Greatest common divisor
+        - Bézout coefficient for a
+        - Bézout coefficient for b
     """
 
     if a == 0:
@@ -92,7 +95,7 @@ def extended_gcd(a: int, b: int) -> tuple[int, int, int]:
         return gcd, y - (b // a) * x, x
 
 
-def mod_inverse(e, phi):
+def mod_inverse(e: int, phi: int) -> int:
     """
     Calculate the modular multiplicative inverse of e mod phi
 
@@ -138,8 +141,8 @@ def generate_keypair(
     if p is None or q is None :
         primes = find_primes(100, 500)
 
-        p = primes[random.choice(primes)] if not p else p
-        q = primes[random.choice(primes)] if not q else q
+        p = random.choice(primes) if not p else p
+        q = random.choice(primes) if not q else q
 
     if not is_prime(p) or not is_prime(q):
         raise ValueError("Both p and q shoud be prime numbers.")
