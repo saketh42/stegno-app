@@ -80,3 +80,4 @@ def encode_image(
     encoded_image = Image.new('RGB', image.size)
     encoded_image.putdata(encoded_pixels)
     encoded_image.save(output_image_path)
+    
