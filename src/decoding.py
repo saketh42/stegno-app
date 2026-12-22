@@ -1,16 +1,16 @@
-from PIL import Image                              # Pillow Imaging Library: Image processing   
+from PIL import Image  # Pillow Imaging Library: Image processing   
+
 from src.decrypt import decrypt
 
+
 def decode_image(image_path, private_key):
-    # Open the image
     image = Image.open(image_path)
 
-    # Convert to RGB Channel to convert to binary
     image = image.convert('RGB')
     
     # Extract pixel data of pixels
     pixels = list(image.getdata())
-    binary_message = ''                           # Extracted Data
+    binary_message = ''                         
     
     # Decoding process
     for pixel in pixels:
